@@ -1,0 +1,18 @@
+﻿Input point A (x y z): Input point B (x y z): A = (0.00, 0.00, 0.00)
+B = (3.00, 4.00, 12.00)
+Euclidean distance: 13.00
+Manhattan distance: 19.00
+Chebyshev distance: 12.00
+Midpoint: (1.50, 2.00, 6.00)
+
+-------- Member function vs friend function --------
+a.distanceTo(b)          = 13.00   (member function, uses this)
+euclideanDistance(a, b)  = 13.00   (friend function, two equal parameters)
+
+-------- Overloaded friend function --------
+euclideanDistance(b)     = 13.00   (1 argument  -> distance to the origin)
+euclideanDistance(a)     = 0.00   (1 argument  -> distance to the origin)
+
+-------- Getters, setters and Init --------
+c after Init(1, 2, 3): (1.00, 2.00, 3.00)
+c after setX(4.0):     (4.00, 2.00, 3.00)   getX() = 4.00, getY() = 2.00, getZ() = 3.00

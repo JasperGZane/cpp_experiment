@@ -1,0 +1,13 @@
+﻿Input date (year month day): Error: 2026-02-30 is not a valid date, reset to 1900-01-01
+Date: 1900-01-01
+Weekday: 星期一
+
+-------- Extended part (optional) --------
+1900 is a leap year? No
+Next day: 1900-01-02 (星期二)
+Try setMonth(13) on a copy:
+Error: 1900-13-01 is not a valid date, month unchanged
+  Date: 1900-01-01  (month unchanged)
+Try setDay(31) on 2026-04-30:
+Error: 2026-04-31 is not a valid date, day unchanged
+  Date: 2026-04-30  (day unchanged)

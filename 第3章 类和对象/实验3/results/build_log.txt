@@ -1,0 +1,13 @@
+﻿[1/4] task1_Date      --> build\Date.exe
+Date.cpp
+[2/4] task2_Triangle  --> build\Triangle.exe
+Triangle.cpp
+[3/4] task3_MyArray   --> build\MyArrayDemo.exe
+main.cpp
+MyArray.cpp
+正在生成代码...
+[4/4] task4_Point     --> build\Point.exe
+Point.cpp
+
+[OK] All four programs were built into the "build" folder.
+

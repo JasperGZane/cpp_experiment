@@ -1,0 +1,12 @@
+﻿Input date (year month day): Date: 2026-11-24
+Weekday: 星期二
+
+-------- Extended part (optional) --------
+2026 is a leap year? No
+Next day: 2026-11-25 (星期三)
+Try setMonth(13) on a copy:
+Error: 2026-13-24 is not a valid date, month unchanged
+  Date: 2026-11-24  (month unchanged)
+Try setDay(31) on 2026-04-30:
+Error: 2026-04-31 is not a valid date, day unchanged
+  Date: 2026-04-30  (day unchanged)

@@ -1,0 +1,10 @@
+# 编译输出（可随时用 build_all.bat 重新生成）
+build/
+build_cmake/
+_cmake_test/
+
+# 编译器中间文件
+*.obj
+*.exe
+*.ilk
+*.pdb
